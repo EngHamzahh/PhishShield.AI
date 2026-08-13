@@ -1,0 +1,6 @@
+{
+  "name": "Advanced Phishing URL Threat Analyzer",
+  "description": "Professional cyber threat intelligence engine for analyzing web URLs and detecting phishing, homograph attacks, and credential harvesters using advanced lexical heuristics and Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

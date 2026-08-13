@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.shadow-glow {
+  filter: drop-shadow(0 0 12px rgba(239, 68, 68, 0.45));
+}
+
+.shadow-glow-blue {
+  filter: drop-shadow(0 0 12px rgba(37, 99, 235, 0.4));
+}
+
+.shadow-glow-emerald {
+  filter: drop-shadow(0 0 12px rgba(16, 185, 129, 0.4));
+}
+
+.shadow-glow-orange {
+  filter: drop-shadow(0 0 12px rgba(249, 115, 22, 0.4));
+}
+
+/* Custom cyber scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
